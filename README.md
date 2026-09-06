@@ -5,7 +5,7 @@
 **Backend-heavy software engineer** — data models, APIs, queues, scoring, deployment.
 CS @ PDEU, Gandhinagar · CGPA 8.9/10
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://parthmistry.me)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://code.parthmistry.me)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/parth-mistry-771064329)
 [![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/ParthDSA/)
 [![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/xprimeparth)
@@ -19,6 +19,7 @@ CS @ PDEU, Gandhinagar · CGPA 8.9/10
 // parth.js
 const parth = {
   role: "Product-minded software engineer",
+  site: "code.parthmistry.me",
   building: ["backend-heavy AI systems", "automation infrastructure", "security & risk tools"],
   shipped: ["Pramaan", "Inference", "VulnCascade"],
   now: "Sem 5 — DSA depth, system design, GTM/deliverability infra"
@@ -28,7 +29,9 @@ const parth = {
 I build complete products, not demos — the data models, APIs, queues, and scoring
 underneath the interface. Lately that instinct has extended into GTM: cold-email
 deliverability and automation infrastructure (Clay, n8n) for outbound teams —
-same discipline, different surface.
+same discipline, different surface. Portfolio and case studies live at
+[code.parthmistry.me](https://code.parthmistry.me); each build below also runs
+on its own subdomain.
 
 <br>
 
@@ -65,19 +68,31 @@ same discipline, different surface.
 
 ## Builds
 
-**[Pramaan](https://parthmistry.me)** — land-risk & simulated options platform for
-fragmented land records. Title-chain signals, record-gap detection, ML-assisted
-risk scoring, options and settlement flow.
-`Next.js` `FastAPI` `PostgreSQL` `Redis` `Celery` `Docker` `scikit-learn`
+### [Pramaan](https://pramaan.parthmistry.me)
+Land-risk and simulated land-options platform for fragmented land records.
+**Why it matters:** land disputes can take decades — a record that looks complete
+can still hide title, map, or encumbrance gaps.
+**Core flow:** title-chain signals → record-gap detection → parcel exploration →
+ML-assisted risk scoring → options and settlement flow.
+`Next.js` `FastAPI` `PostgreSQL` `Redis` `Celery` `Docker` `pandas` `scikit-learn` `XGBoost`
 
-**[Inference](https://parthmistry.me)** — AI hiring-intelligence platform for bulk
-resume screening. S3 uploads, SQS-dispatched workers, async AI scoring, live
-progress via Firebase.
-`Node.js` `Express` `MongoDB` `AWS S3/SQS` `OpenAI API` `Firebase`
+### [Inference](https://inference.parthmistry.me)
+AI hiring-intelligence platform for bulk resume screening.
+**Why it matters:** manual screening is slow, repetitive, and hard to audit at
+real application volume.
+**Core flow:** jobs created → resumes land in S3 → SQS dispatches workers → AI
+scores candidates → Firebase reports live progress.
+`Node.js` `Express` `MongoDB` `AWS S3/SQS` `OpenAI API` `Firebase` `Docker` `Jest`
 
-**[VulnCascade](https://parthmistry.me)** — dependency-risk scanner. Parses a
-manifest, queries OSV, scores blast radius, maps impact with D3.
-`Next.js` `PostgreSQL` `OSV API` `D3.js` `Vitest`
+### [VulnCascade](https://vulncascade.parthmistry.me)
+Dependency-risk scanner that shows how vulnerable packages affect a project.
+**Why it matters:** risk often hides in transitive packages — CVE lists alone
+don't show blast radius or impact.
+**Core flow:** manifest parsed → OSV queried → risk scored → scans stored →
+dependency impact visualized.
+`Next.js` `PostgreSQL` `OSV API` `D3.js` `Node.js` `Vitest`
+
+<sub>Source for each is linked from its case study on [code.parthmistry.me](https://code.parthmistry.me).</sub>
 
 <br>
 
@@ -86,6 +101,13 @@ manifest, queries OSV, scores blast radius, maps impact with D3.
 DSA and system design depth, backend security fundamentals, and building GTM
 automation infrastructure — deliverability audits and Clay/n8n pipelines for
 outbound teams.
+
+<br>
+
+## Beyond the terminal
+
+Chess · touch typing at 80+ WPM · drawing · badminton — pattern recognition and
+deliberate decisions, on and off screen.
 
 <br>
 
